@@ -2,7 +2,7 @@
 
 A comprehensive collection of datasets, tools, learning materials, and career opportunities curated by the UW Sports Analytics Club.
 
-## 📈 Datasets
+## Datasets
 
 ### Professional Sports
 - **NBA Stats API** - Official NBA statistics and player data
@@ -31,7 +31,7 @@ A comprehensive collection of datasets, tools, learning materials, and career op
 - **ESPN APIs** - Various sports data endpoints
 - **The Sports DB** - Free sports database API
 
-## 🛠️ Tools & Libraries
+## Tools & Libraries
 
 ### Python
 - **pandas** - Data manipulation and analysis
@@ -58,7 +58,7 @@ A comprehensive collection of datasets, tools, learning materials, and career op
 - **Selenium** - Automated web browser testing
 - **Postman** - API development and testing
 
-## 📚 Learning Resources
+## Learning Resources
 
 ### Books
 - **"Moneyball" by Michael Lewis** - Classic sports analytics narrative
@@ -84,7 +84,7 @@ A comprehensive collection of datasets, tools, learning materials, and career op
 - **Chart Party (SB Nation)** - Creative sports data storytelling
 - **StatMuse** - Sports statistics and trivia
 
-## 💼 Career Opportunities
+## Career Opportunities
 
 ### Job Boards
 - **TeamWork Online** - Sports industry job board
@@ -117,7 +117,7 @@ A comprehensive collection of datasets, tools, learning materials, and career op
 - Oliver Wyman Sports Business
 - Independent sports analytics consultancies
 
-## 🎯 Getting Started
+## Getting Started
 
 ### For Beginners
 1. **Start with Python basics** - Learn pandas and matplotlib
@@ -140,7 +140,7 @@ A comprehensive collection of datasets, tools, learning materials, and career op
 - **Database Management** - SQL for data storage and retrieval
 - **Communication** - Presenting insights to non-technical stakeholders
 
-## 🤝 Contributing
+## Contributing
 
 We welcome contributions from club members and the broader sports analytics community!
 
@@ -156,15 +156,7 @@ We welcome contributions from club members and the broader sports analytics comm
 - Categorize resources appropriately
 - Include both free and paid resources (mark paid resources clearly)
 
-## 📞 Contact
+## Contact
 
-- **Club Leadership**: [Club Email]
+- **Club Leadership**: sportsanalytics@uw.edu
 - **GitHub Issues**: For suggesting new resources or reporting broken links
-- **Club Meetings**: [Meeting Schedule/Location]
-
----
-
-*Last Updated: June 2025*
-*Maintained by: UW Sports Analytics Club Executive Team*
-
-**Disclaimer**: This repository is for educational purposes. Always respect data usage policies and terms of service when accessing sports data APIs and websites.
