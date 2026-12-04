@@ -132,6 +132,7 @@ A comprehensive collection of datasets, tools, learning materials, and career op
 - **Fantasy sports optimizer** - Build lineup selection algorithms
 - **Injury impact analysis** - Study how injuries affect team performance
 - **Stadium attendance patterns** - Analyze factors affecting game attendance
+- **World Cup final score audit** - Use [OpenFootball match data](https://github.com/openfootball/worldcup.json) to classify five finals by how they were decided. [Check your results against the scorecards](https://jacobiusmakes.github.io/parlayapi-notebooks/world-cup-finals-quiz/) and explain why shootout kicks belong outside the match goal total.
 
 ### Essential Skills to Develop
 - **Statistical Analysis** - Understanding distributions, correlations, regression
